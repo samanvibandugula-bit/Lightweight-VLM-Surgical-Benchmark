@@ -1,2 +1,2 @@
 # Lightweight-VLM-Surgical-Benchmark
-Evaluation of lightweight vision-language models for anatomical recognition and safe/unsafe region classification in laparoscopic images.
+Evaluation of eight publicly available lightweight vision-language models for anatomical recognition and safe/unsafe region classification in laparoscopic images, each one using an independently selected subset of 200 expert-annotated laparoscopic images from the BrachioLab/cholec dataset. Performance is assessed using task-specific evaluation metrics including overlap accuracy for anatomical structure recognition and false-safe rate for safe/unsafe region classification.
